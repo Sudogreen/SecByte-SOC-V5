@@ -1,0 +1,16 @@
+.venv/
+venv/
+.local/
+.env*
+*.db*
+*.log
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+node_modules/
+.next/
+out/
+.ruff_cache/
+.simulation/

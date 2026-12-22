@@ -1,0 +1,11 @@
+**
+!backend/
+!backend/app/
+!backend/app/**
+!backend/requirements.txt
+!frontend/
+!frontend/out/
+!frontend/out/**
+**/__pycache__/
+**/.env*
+.simulation/
